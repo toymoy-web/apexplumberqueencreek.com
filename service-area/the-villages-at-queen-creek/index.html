@@ -123,6 +123,16 @@
  ]
 }
 </script>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
+<style id="verified-b12-viewport">@media(max-width:900px){button[data-menu-fit]{display:inline-grid!important;place-items:center;min-width:44px;min-height:44px;padding:7px!important;border-radius:7px;color:#172d43!important;background:#fff!important;border:1px solid #718298!important}button[data-menu-fit]>span:not(.menu-fit-lines){display:none!important}button[data-menu-fit]:before,button[data-menu-fit]:after{content:none!important}button[data-menu-fit] .menu-fit-lines{display:block!important;width:22px;height:16px;background:linear-gradient(currentColor,currentColor) top/100% 2px no-repeat,linear-gradient(currentColor,currentColor) center/100% 2px no-repeat,linear-gradient(currentColor,currentColor) bottom/100% 2px no-repeat}button[data-close-fit]{min-width:44px;min-height:44px}button[data-new-close]{display:block;margin:0 14px 12px auto;padding:8px 12px;background:#fff;color:#172d43;border:1px solid #68788a;border-radius:6px;font-weight:700}}[data-b12-compact]{margin-block:clamp(1.05rem,1.3vw,1.2rem)!important}[data-b12-pre]{padding-bottom:12px!important;margin-bottom:0!important}[data-b12-pre]>:last-child,[data-b12-pre]>:last-child>:last-child{margin-bottom:0!important}[data-b12-shell]{padding-top:12px!important;margin-top:0!important}[data-b12-next]{padding-top:12px!important;margin-top:0!important}[data-b12-next]>:first-child{margin-top:0!important}</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -185,13 +195,13 @@
 <li><a href="/blog/">Blog</a></li>
 <li><a href="/contact/">Contact</a></li>
 </ul>
-<button aria-controls="mob-drawer" aria-expanded="false" aria-label="Open navigation menu" class="hamburger" id="mob-toggle"></button>
+<button aria-controls="mob-drawer" aria-expanded="false" aria-label="Open navigation menu" class="hamburger" id="mob-toggle" data-menu-fit="true"><span class="menu-fit-lines" aria-hidden="true"></span></button>
 </div>
 </nav>
 </header>
 <div aria-label="Navigation menu" aria-modal="true" class="mob-drawer" hidden="" id="mob-drawer" role="dialog">
 <div class="drawer-inner">
-<button aria-label="Close navigation menu" class="drawer-close" id="drawer-close">✕</button>
+<button aria-label="Close navigation menu" class="drawer-close" id="drawer-close" data-close-fit="true">✕</button>
 <ul role="list">
 <li><a href="/">Home</a></li>
 <li><a href="/drain-cleaning-unclogging/">Drain Cleaning &amp; Unclogging</a></li>
@@ -245,7 +255,9 @@
 </div>
 </div>
 </section>
-<section class="story">
+
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="location" data-b12-compact="true"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Need a plumber at your address?</strong><p class="body-dispatch-text">Tell us your ZIP code and what is happening so dispatch can check coverage for that address.</p></div><a class="body-dispatch-call" href="tel:+14807419332">Call (480) 741-9332</a></section>
+<section class="story" data-b12-next="true">
 <div class="container">
 <div class="panel-card">
 <h2>What To Check If Your Home Is Original</h2>
@@ -346,7 +358,7 @@
 <ul class="side-list">
 <li>Flat written pricing before work starts</li>
 
-<li>Same-day service when you call early</li>
+<li>Ask dispatch about availability</li>
 <li>Queen Creek and nearby The Villages at Queen Creek</li>
 </ul>
 <a class="side-rel link-accent" href="/water-heater-repair/">Water Heater Repair →</a>

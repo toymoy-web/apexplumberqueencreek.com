@@ -146,6 +146,25 @@
  ]
 }
 </script>
+<style id="service-intake-layout">
+.leadsmart-intake { display: flow-root; margin-block: clamp(1.25rem, 3vw, 2rem); }
+.leadsmart-intake > h2 { margin-block: 0 .625rem; }
+.leadsmart-intake > p { margin-block: 0 .75rem; }
+.leadsmart-intake > :last-child { margin-block-end: 0; }
+</style>
+<style id="service-hero-intake-layout">
+p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
+</style>
+<style id="body-dispatch-layout">
+.body-dispatch { --dispatch-tone: color-mix(in srgb, var(--brand, var(--accent, #335b72)) 55%, #142a38); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem 1.25rem; box-sizing:border-box; color:#182e3a; background:color-mix(in srgb, var(--dispatch-tone) 8%, white); border:1px solid color-mix(in srgb, var(--dispatch-tone) 30%, white); border-inline-start:.3rem solid var(--dispatch-tone); border-radius:.55rem; padding:clamp(1rem, 2.6vw, 1.5rem); margin-block:clamp(1.4rem, 3.5vw, 2.5rem); }
+.body-dispatch-copy { flex:1 1 15rem; min-inline-size:0; }
+.body-dispatch .body-dispatch-label { display:block; margin:0 0 .3rem; color:#182e3a; font-size:1.13rem; line-height:1.3; font-weight:750; }
+.body-dispatch .body-dispatch-text { color:#223743; margin:0; font-size:1rem; line-height:1.5; }
+.body-dispatch .body-dispatch-call { display:inline-flex; box-sizing:border-box; align-items:center; justify-content:center; max-inline-size:100%; min-block-size:44px; border-radius:.4rem; padding:.65rem 1rem; font-size:1rem; line-height:1.25; color:#fff; background:var(--dispatch-tone); text-decoration:none; font-weight:750; }
+.body-dispatch .body-dispatch-call:hover,.body-dispatch .body-dispatch-call:focus-visible { color:#fff; background:#193340; }
+@media (max-width: 570px) { .body-dispatch .body-dispatch-call { flex:1 1 100%; } }
+</style>
+<style id="verified-b12-viewport">@media(max-width:900px){button[data-menu-fit]{display:inline-grid!important;place-items:center;min-width:44px;min-height:44px;padding:7px!important;border-radius:7px;color:#172d43!important;background:#fff!important;border:1px solid #718298!important}button[data-menu-fit]>span:not(.menu-fit-lines){display:none!important}button[data-menu-fit]:before,button[data-menu-fit]:after{content:none!important}button[data-menu-fit] .menu-fit-lines{display:block!important;width:22px;height:16px;background:linear-gradient(currentColor,currentColor) top/100% 2px no-repeat,linear-gradient(currentColor,currentColor) center/100% 2px no-repeat,linear-gradient(currentColor,currentColor) bottom/100% 2px no-repeat}button[data-close-fit]{min-width:44px;min-height:44px}button[data-new-close]{display:block;margin:0 14px 12px auto;padding:8px 12px;background:#fff;color:#172d43;border:1px solid #68788a;border-radius:6px;font-weight:700}}</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -208,13 +227,13 @@
 <li><a href="/blog/">Blog</a></li>
 <li><a href="/contact/">Contact</a></li>
 </ul>
-<button aria-controls="mob-drawer" aria-expanded="false" aria-label="Open navigation menu" class="hamburger" id="mob-toggle"></button>
+<button aria-controls="mob-drawer" aria-expanded="false" aria-label="Open navigation menu" class="hamburger" id="mob-toggle" data-menu-fit="true"><span class="menu-fit-lines" aria-hidden="true"></span></button>
 </div>
 </nav>
 </header>
 <div aria-label="Navigation menu" aria-modal="true" class="mob-drawer" hidden="" id="mob-drawer" role="dialog">
 <div class="drawer-inner">
-<button aria-label="Close navigation menu" class="drawer-close" id="drawer-close">✕</button>
+<button aria-label="Close navigation menu" class="drawer-close" id="drawer-close" data-close-fit="true">✕</button>
 <ul role="list">
 <li><a href="/">Home</a></li>
 <li><a href="/drain-cleaning-unclogging/">Drain Cleaning &amp; Unclogging</a></li>
@@ -240,6 +259,7 @@
 <div>
 <div class="kick">24/7 Emergency Repair</div>
 <h1>Emergency Sewer Line Repair in Queen Creek, AZ</h1>
+<p class="service-hero-intake">When you call, tell us which fixtures back up and whether you already have a sewer camera report.</p>
 <p>Sewage coming up in a tub, a house-wide backup, or a soggy patch in the yard that will not dry out is a sewer emergency. Our 24/7 line sends a technician who diagnoses the cause with a camera before recommending a fix. We repair localized damage without always requiring a full line replacement.</p>
 <div class="cta-row">
 <a class="btn" href="tel:+14807419332">☎ Call (480) 741-9332</a>
@@ -272,6 +292,28 @@
 <p class="mt-14">Responsibility matters here. The Town says the owner is responsible for cleaning and maintaining the sewer line from the house to the connection with the Town sewer main, and that the Town only repairs service lines in the public right of way. Call <a class="link-accent-strong" href="tel:+14807419332">(480) 741-9332</a> and we will help you work out which side you are on.</p>
 </div>
 </div>
+</section>
+
+
+<section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Dealing with a repeat sewer problem?</strong><p class="body-dispatch-text">Mention any camera report and whether wastewater is coming back into the building.</p></div><a class="body-dispatch-call" href="tel:+14807419332">Call (480) 741-9332</a></section>
+<section class="leadsmart-intake" id="leadsmart-intake-s0" aria-labelledby="leadsmart-intake-s0-title">
+<h2 id="leadsmart-intake-s0-title">Emergency sewer backups, odors and roots</h2>
+<p>For an emergency sewer backup, tell us whether sewage comes up through a basement drain, bathtub or shower, and whether using another fixture sets it off. Say if there is a sewer odor without standing water. For repeat clogs, mention whether a prior camera visit found roots and whether you are calling about root removal or another inspection.</p>
+</section>
+
+<section class="leadsmart-intake" id="leadsmart-intake-s1" aria-labelledby="leadsmart-intake-s1-title">
+<h2 id="leadsmart-intake-s1-title">Sewer line repair, replacement and trenchless methods</h2>
+<p>Describe any crack, collapse, belly or damaged joint found on inspection. A cast iron, clay or Orangeburg sewer line can raise different replacement questions. Ask whether a short repair, open excavation, trenchless pipe lining or pipe bursting fits the condition and access. Lining and replacement are not the same job.</p>
+</section>
+
+<section class="leadsmart-intake" id="leadsmart-intake-s3" aria-labelledby="leadsmart-intake-s3-title">
+<h2 id="leadsmart-intake-s3-title">Sewer cleanout repair or installation</h2>
+<p>Call about installing a new sewer cleanout, repairing a damaged one or replacing a broken cap. A usable cleanout gives access for clearing and camera work. Tell us if wastewater is coming through it; that can point to a blockage beyond the access opening.</p>
+</section>
+
+<section class="leadsmart-intake" id="leadsmart-intake-p1" aria-labelledby="leadsmart-intake-p1-title">
+<h2 id="leadsmart-intake-p1-title">Basement bathroom plumbing and backwater valves</h2>
+<p>Tell us whether the bathroom is below the sewer line and whether the job is a new connection, pump or drain issue, or a backwater valve. A backwater valve limits reverse flow on a drain; it is not a drinking-water backflow assembly. The existing drainage layout determines what needs inspection before installation.</p>
 </section>
 <section class="story bg-alt">
 <div class="container">
@@ -353,7 +395,7 @@
 </div>
 </div>
 </section>
-<div class="emergency">
+<div class="emergency" data-service-close="true">
 <div class="container emergency-inner">
 <div><h3>Sewer Backing Up Right Now?</h3><p>We treat an active sewer backup as an emergency, day or night, anywhere in Queen Creek.</p></div>
 <a class="btn btn-on-primary" href="tel:+14807419332">☎ Call (480) 741-9332</a>
@@ -394,12 +436,12 @@
 <aside aria-label="Plumber contact" class="sidecard">
 <div class="kick">24/7 Emergency Line Open</div>
 <p class="side-h">Sewer Line Repair</p>
-<p class="side-line">Talk to a plumber about sewer line repair today. We answer day and night.</p>
+<p class="side-line">Call dispatch to check availability. We answer day and night.</p>
 <a class="btn" href="tel:+14807419332">☎ Call (480) 741-9332</a>
 <ul class="side-list">
 <li>Flat written pricing before work starts</li>
 
-<li>Same-day service when you call early</li>
+<li>Ask dispatch about availability</li>
 <li>Queen Creek, Maricopa and Pinal County</li>
 </ul>
 <a class="side-rel link-accent" href="/sewer-line-replacement/">Sewer Line Replacement →</a>
